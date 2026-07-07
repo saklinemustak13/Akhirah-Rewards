@@ -1,0 +1,2 @@
+# Akhirah-Rewards
+🕌 Akhirah Rewards  A premium, modern, and responsive web application designed to motivate Muslims to perform good deeds by showcasing **strictly authentic rewards** mentioned in the Qur’an and authentic Hadith.
