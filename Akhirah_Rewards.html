@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover authentic rewards promised by Allah and His Messenger ﷺ.">
+    <meta name="theme-color" content="#0F172A">
+    <title>Akhirah Rewards</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="bg-pattern"></div>
+
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <h1 class="logo">Akhirah Rewards</h1>
+            <div class="nav-controls">
+                <div class="xp-badge tooltip">
+                    🌟 <span id="xp-display">0</span> XP
+                    <span class="tooltiptext">Motivation only. True reward is with Allah.</span>
+                </div>
+                <button id="theme-toggle" aria-label="Toggle Theme">🌓</button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="hero">
+            <h2 class="hero-title">A Small Deed Can Lead to Eternal Reward</h2>
+            <p class="hero-subtitle">Discover authentic rewards promised by Allah and His Messenger ﷺ.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('calculator')">Verified Counter</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('explore')">Explore Rewards</button>
+            </div>
+        </header>
+
+        <section class="calculator-section" id="calculator">
+            <h3 class="section-heading">Verified Reward Counter</h3>
+            <p class="section-desc">Calculations strictly based on authentic Hadith numbers.</p>
+            
+            <div class="calc-grid">
+                <div class="glass-card calc-card">
+                    <h4>📖 Qur'an Recitation</h4>
+                    <p class="calc-hint">1 Letter = 10 Hasanat (Jami' at-Tirmidhi)</p>
+                    <div class="input-group">
+                        <input type="number" id="quran-letters" placeholder="Letters read" min="1">
+                        <button class="btn btn-primary" onclick="calculateQuran()">Calculate</button>
+                    </div>
+                    <div id="quran-result" class="calc-result hidden"></div>
+                </div>
+
+                <div class="glass-card calc-card">
+                    <h4>🕌 Walk to Mosque</h4>
+                    <p class="calc-hint">1 Step = 1 Good Deed, 1 Sin Erased, 1 Rank Elevated (Sahih Muslim)</p>
+                    <div class="input-group">
+                        <input type="number" id="mosque-steps" placeholder="Total steps" min="1">
+                        <button class="btn btn-primary" onclick="calculateSteps()">Calculate</button>
+                    </div>
+                    <div id="mosque-result" class="calc-result hidden"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="controls-section" id="explore">
+            <input type="text" id="search-bar" placeholder="Search prayer, charity, Jannah...">
+            <div class="filters" id="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="quran">Qur'an</button>
+                <button class="filter-btn" data-filter="hadith">Hadith</button>
+                <button class="filter-btn" data-filter="daily">Daily Deeds</button>
+            </div>
+        </section>
+
+        <section class="cards-grid" id="cards-container">
+            </section>
+
+        <section class="tracker-section" id="tracker">
+            <h3 class="section-heading">Daily Tracker</h3>
+            <div class="tracker-glass glass-card">
+                <div id="tracker-list" class="tracker-list">
+                    </div>
+                <div id="tracker-message" class="tracker-message hidden">
+                    <p>May Allah accept your deeds. 🌟 +70 App XP added!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="reward-modal" class="modal hidden">
+        <div class="modal-content glass-card">
+            <button id="close-modal" class="close-btn">&times;</button>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Strictly based on authentic Qur'an and Sunnah.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
